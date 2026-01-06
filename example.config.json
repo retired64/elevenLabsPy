@@ -1,0 +1,6 @@
+{
+  "api_key": "API_AQUI",
+  "default_voice": "JBFqnCBsd6RMkjVDRZzb",
+  "default_model": "eleven_multilingual_v2",
+  "default_format": "mp3_44100_128"
+}
